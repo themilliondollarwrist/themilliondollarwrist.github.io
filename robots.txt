@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://themilliondollarwrist.github.io/sitemap.xml
